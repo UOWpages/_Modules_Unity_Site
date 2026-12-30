@@ -715,7 +715,7 @@
     frame.removeAttribute("src");
     home.hidden = false;
     setMeta("Home");
-    document.title = "3DIMD Course Site";
+    document.title = "Unity Module Resources";
     setActiveLink("home");
     saveNavState("home");
     if (updateUrl) {
@@ -772,7 +772,7 @@
       pollTutorialMetaFromFrame();
     }
 
-    document.title = `3DIMD | ${label}`;
+    document.title = `Unity Module Resources | ${label}`;
     setActiveLink(pageKey);
     saveNavState(pageKey);
     if (updateUrl) {
