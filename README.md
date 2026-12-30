@@ -3,15 +3,16 @@ Common Unity resources for Modules, Including Unity Install and Architecture Bas
 
 ## Site
 
-`site/` contains a lecture-only site with Lectures 01b, 02b, 03b, 04b, 05b and
-10. Serve that directory with a local HTTP server to preview the site; open
+`site/` contains a lecture-only site with Lectures 01b, 02b, 03a, 03b, 04b and
+05b. Serve that directory with a local HTTP server to preview the site; open
 `index.html` through the server rather than directly as a file.
 
 The lecture pages, their required images, and the shared CSS and JavaScript
 were copied from [3DIMD Site](https://github.com/UOWpages/3DIMD_Site)
 at commit `7426609322b7d842cc7741ac3dbb4e26c16f4d60`. The site shell and
 navigation are specific to this repository, and the shell JavaScript uses this
-site's title. Lecture 10 links back to 3DIMD for its related tutorials.
+site's title. Lecture 03a (Pivots and Animation) is the 3DIMD Lecture 10,
+renamed here; it links back to 3DIMD for its related tutorials.
 The source's Blender origins and pivots cheatsheet target currently returns
 404 on 3DIMD; the link is retained for traceability.
 Lecture 03b is labelled according
